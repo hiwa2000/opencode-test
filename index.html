@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Webseite | Dein interaktives Erlebnis</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Canvas für die 3D-Szene -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Ladeoverlay -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>Lade 3D-Szene...</p>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">3D<span>WEB</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">Über uns</a></li>
+      <li><a href="#works">Projekte</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+    <div class="menu-toggle" id="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 data-text="WILLKOMMEN">WILLKOMMEN</h1>
+      <h2>In der dritten Dimension</h2>
+      <p>
+        Erlebe interaktive 3D-Grafiken direkt im Browser – ohne Plugins, ohne Installation.
+      </p>
+      <a href="#works" class="btn btn-primary">Projekte ansehen</a>
+      <a href="#about" class="btn btn-outline">Mehr erfahren</a>
+    </div>
+  </section>
+
+  <!-- Über uns -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header">
+        <h2>Über <span class="accent">uns</span></h2>
+        <p class="subtitle">Wir verwandeln Ideen in interaktive Erlebnisse.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>🎨 Three.js</h3>
+          <p>Leistungsstarke 3D-Grafik mit WebGL direkt im Browser.</p>
+        </div>
+        <div class="about-card">
+          <h3>⚡ Performant</h3>
+          <p>Optimiert für Desktop und mobile Endgeräte.</p>
+        </div>
+        <div class="about-card">
+          <h3>📱 Responsive</h3>
+          <p>Passt sich automatisch an jede Bildschirmgröße an.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projekte -->
+  <section id="works" class="section works bg-dark">
+    <div class="container">
+      <div class="section-header">
+        <h2>Unsere <span class="accent">Projekte</span></h2>
+        <p class="subtitle">Eine Auswahl unserer 3D-Arbeiten.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">🌐</div>
+          <h3>Virtual Showroom</h3>
+          <p>Interaktiver 3D-Produktraum für E-Commerce.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-image">🎮</div>
+          <h3>3D Game Demo</h3>
+          <p>Browserbasiertes 3D-Spiel mit Physik.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-image">🏛️</div>
+          <h3>Architektur-Viz</h3>
+          <p>Realistische Architekturvisualisierungen.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-image">📊</div>
+          <h3>Data Visualization</h3>
+          <p>3D-Datenvisualisierung für Unternehmen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header">
+        <h2>Kontakt <span class="accent">aufnehmen</span></h2>
+        <p class="subtitle">Lass uns dein nächstes 3D-Projekt starten.</p>
+      </div>
+      <div class="contact-content">
+        <form class="contact-form">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Dein Name" required />
+          </div>
+          <div class="form-group">
+            <label>E-Mail</label>
+            <input type="email" placeholder="deine@email.de" required />
+          </div>
+          <div class="form-group">
+            <label>Nachricht</label>
+            <textarea placeholder="Was möchtest du uns sagen?" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Nachricht senden</button>
+        </form>
+        <div class="contact-info">
+          <p>📧 info@deine3dwebseite.de</p>
+          <p>📍 Berlin, Deutschland</p>
+          <p>🕒 Mo–Fr 9:00–18:00 Uhr</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Deine 3D Webseite. Erstellt mit Three.js.</p>
+    </div>
+  </footer>
+
+  <!-- Three.js Bibliothek -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
